@@ -12,15 +12,7 @@ The final grade is based on the group project and an oral exam. The project cove
 
 ## Project topics
 
-Each group picks one topic. The full descriptions are in the [assignments repository](https://github.com/{{ site.org }}/assignments/tree/main/project), which you can open after [enrolling]({{ '/getting-started.html' | relative_url }}).
-
-- **Board game café:** customers reserve tables and borrow games.
-- **Personal finance tracker:** users keep track of their personal finances.
-- **Review roulette:** an online pub quiz in real time, about landmarks around the world.
-- **Campus Eats:** food delivery on campus.
-- **Campus Ride:** ride-sharing on campus.
-
-You can use any language and technology that fits the project requirements.
+The project topics for 2027 are to be announced.
 
 ## Groups
 

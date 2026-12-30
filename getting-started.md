@@ -27,7 +27,7 @@ After approval, you get access to the [{{ site.org }}](https://github.com/{{ sit
 
 | Repository | What it is for |
 |------------|----------------|
-| [`assignments`](https://github.com/{{ site.org }}/assignments) | Lab texts, starter code, and project descriptions. You can only read it. |
+| [`assignments`](https://github.com/{{ site.org }}/assignments) | Lab texts, starter code, and the project description. You can only read it. |
 | `username-labs` | Your private repository, named after your GitHub username. Push your lab solutions here. |
 | `groupname` | Your group's repository for the [project]({{ '/project/' | relative_url }}). It is created when your group is approved. |
 
