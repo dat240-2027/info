@@ -10,6 +10,8 @@ The final grade is based on the group project and an oral exam. The project cove
 {% for p in site.data.project %}- **{{ p.what }}:** {{ p.date | date: "%A %-d %B" }} at 23:59
 {% endfor %}- **Oral exam:** to be announced, probably within two weeks after the project is due
 
+These dates may still change.
+
 ## Project topics
 
 The project topics for 2027 are to be announced.

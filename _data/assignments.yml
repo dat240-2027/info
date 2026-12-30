@@ -1,13 +1,18 @@
+# Fill in title, summary, and page (link to the lab text) when a lab is
+# announced. Empty fields show "to be announced".
 # Deadlines must match assignment.json in the tests repository.
 - number: 1
   deadline: 2027-01-27
-  title: Library lending system
-  summary: Domain modeling, business rules, and validation in C#.
+  title:
+  summary:
+  page:
 - number: 2
   deadline: 2027-02-17
-  title: Product inventory management
-  summary: Vertical slice architecture with MediatR and FluentValidation.
+  title:
+  summary:
+  page:
 - number: 3
   deadline: 2027-03-10
-  title: Order processing system
-  summary: Domain events and event handlers with MediatR notifications.
+  title:
+  summary:
+  page:

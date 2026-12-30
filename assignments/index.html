@@ -3,17 +3,17 @@ title: Labs
 section: Labs
 wide: true
 ---
-<p class="lead">Three compulsory individual labs in C#. Each needs a score of 100% in QuickFeed and approval in the lab.</p>
+<p class="lead">Three compulsory individual labs. Each needs a score of 100% in QuickFeed and approval in the lab.</p>
 <div class="table"><table>
 <thead><tr><th scope="col">Lab</th><th scope="col">Deadline</th><th scope="col">Lab text</th></tr></thead>
 <tbody>
 {% for a in site.data.assignments %}<tr>
-<td><strong>Lab {{ a.number }}: {{ a.title }}</strong><br>{{ a.summary }}</td>
+<td><strong>Lab {{ a.number }}{% if a.title %}: {{ a.title }}{% endif %}</strong>{% if a.summary %}<br>{{ a.summary }}{% endif %}</td>
 <td>{{ a.deadline | date: "%a %-d %b %Y" }}, 23:59</td>
-<td><a href="https://github.com/{{ site.org }}/assignments/tree/main/Lab{{ a.number }}">Open on GitHub</a></td>
+<td>{% if a.page %}<a href="{{ a.page }}">Open on GitHub</a>{% else %}To be announced{% endif %}</td>
 </tr>{% endfor %}
 </tbody></table></div>
-<p>The lab texts and starter code are in the private <a href="https://github.com/{{ site.org }}/assignments">assignments repository</a>. You can open it after <a href="{{ '/getting-started.html' | relative_url }}">enrolling in QuickFeed</a>.</p>
+<p>The labs for 2027 are to be announced, and the deadlines may still change. When a lab is announced, you find the text and starter code in the private <a href="https://github.com/{{ site.org }}/assignments">assignments repository</a>. You can open it after <a href="{{ '/getting-started.html' | relative_url }}">enrolling in QuickFeed</a>.</p>
 <p>See <a href="{{ '/submitting.html' | relative_url }}">how to submit a lab and get it approved</a>.</p>
 <h2 id="ai">Using AI tools</h2>
 <p>You may use AI tools to learn, for example to explain a concept, review code you wrote yourself, or suggest tests and edge cases. You must be able to design, build, and explain the software yourself, and you must disclose any use of AI in your submission. See the <a href="{{ site.course_url }}">course description</a>.</p>

@@ -25,12 +25,12 @@ Rooms and times can change. The [official timetable]({{ site.timetable_url }}) a
 <div class="table" markdown="0"><table>
 <thead><tr><th scope="col">Date</th><th scope="col">What is due</th></tr></thead>
 <tbody>
-{% for a in site.data.assignments %}<tr><td>{{ a.deadline | date: "%a %-d %B" }}</td><td>Lab {{ a.number }}: {{ a.title }}</td></tr>
+{% for a in site.data.assignments %}<tr><td>{{ a.deadline | date: "%a %-d %B" }}</td><td>Lab {{ a.number }}{% if a.title %}: {{ a.title }}{% endif %}</td></tr>
 {% endfor %}{% for p in site.data.project %}<tr><td>{{ p.date | date: "%a %-d %B" }}</td><td>{{ p.what }}</td></tr>
 {% endfor %}<tr><td>To be announced</td><td>Oral exam</td></tr>
 </tbody></table></div>
 
-All deadlines are at 23:59.
+All deadlines are at 23:59 and may still change. The labs and project topics are to be announced.
 
 ## Teaching staff
 
