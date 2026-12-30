@@ -1,0 +1,48 @@
+---
+title: Schedule
+wide: true
+---
+<p class="lead">Lectures are Mondays and Tuesdays 08:15–10:00 in KE E-166. Labs are Mondays 10:15–12:00 in KE D-201 and Wednesdays 14:15–16:00 in KE D-301.</p>
+<p>Topics marked "Not final" follow last year's plan and may change. Check the <a href="{{ site.timetable_url }}">official timetable</a> for room changes.</p>
+
+{% for w in site.data.schedule %}
+<section class="week" id="week-{{ w.week }}">
+  <header><h2>Week {{ w.week }}</h2></header>
+  <div>
+  {% for s in w.sessions %}
+    {% assign day = s.date | date: "%a" %}{% assign iso = s.date | date: "%Y-%m-%d" %}
+    {% if s.type == "Lab" %}{% if day == "Mon" %}{% assign time = "10:15–12:00" %}{% assign room = "KE D-201" %}{% else %}{% assign time = "14:15–16:00" %}{% assign room = "KE D-301" %}{% endif %}{% else %}{% assign time = "08:15–10:00" %}{% assign room = "KE E-166" %}{% endif %}
+    <article class="session{% if s.type == 'No teaching' %} off{% elsif s.type == 'Lecture' and s.topic == nil %} open{% endif %}" data-date="{{ iso }}">
+      <p class="when">{% if s.type == "No teaching" %}All week{% else %}<time datetime="{{ iso }}">{{ s.date | date: "%a %-d %b" }}</time><span>{{ time }}</span>{% endif %}</p>
+      <div>
+        <h3>{% if s.type == "Lab" %}{{ s.topic | default: "Lab" | escape }}{% else %}{{ s.topic | default: "To be announced" | escape }}{% endif %}{% if s.tentative %}<span class="tag">Not final</span>{% endif %}</h3>
+        {% if s.points %}<ul>{% for p in s.points %}<li>{{ p }}</li>{% endfor %}</ul>{% endif %}
+        <p class="meta">{% if s.type == "Lab" %}{{ room }}{% else %}<span class="kind {{ s.type | replace: ' ', '-' }}">{{ s.type }}</span>{% if s.lecturer %}{% assign who = site.data.staff | where: "code", s.lecturer | first %} with {{ who.name | default: s.lecturer }}{% endif %}{% endif %}{% if s.note %}. {{ s.note }}{% endif %}</p>
+        {% if s.reading %}<p>Reading: {{ s.reading }}</p>{% endif %}
+        {% if s.links %}<p class="links">{% for l in s.links %}{% if l.file %}{% assign href = l.file | prepend: "/" | relative_url %}{% else %}{% assign href = l.url %}{% endif %}<a href="{{ href }}">{{ l.text }}</a>{% endfor %}</p>{% endif %}
+        {% if s.deadline %}<p class="due">{{ s.deadline }} due at 23:59</p>{% endif %}
+      </div>
+    </article>
+  {% endfor %}
+  </div>
+</section>
+{% endfor %}
+<section class="week" id="week-17">
+  <header><h2>Week 17</h2></header>
+  <div><article class="session" data-date="2027-04-28"><p class="when"><time datetime="2027-04-28">Wed 28 Apr</time></p><div><h3>Project code and report</h3><p class="due">Project due at 23:59</p></div></article></div>
+</section>
+<section class="week" id="exam">
+  <header><h2>Oral exam</h2></header>
+  <div><article class="session open"><p class="when"></p><div><h3>Dates to be announced</h3><p>Each group presents its project and answers questions.</p></div></article></div>
+</section>
+<script>
+// Marks the next session that has not passed yet.
+(() => {
+  const now = new Date();
+  const today = new Date(now - now.getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+  const next = [...document.querySelectorAll("[data-date]:not(.off)")].find((s) => s.dataset.date >= today);
+  if (!next) return;
+  next.classList.add("next");
+  next.querySelector("h3").insertAdjacentHTML("beforeend", '<span class="tag">Next</span>');
+})();
+</script>

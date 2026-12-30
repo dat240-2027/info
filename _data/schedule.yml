@@ -1,0 +1,227 @@
+# The course schedule. Dates follow the official UiS timetable (TP).
+# Leave `topic:` empty to show "To be announced".
+#
+# Session fields (all but date and type are optional):
+#   type:      Lecture | Lab | No teaching
+#   topic, points (list), lecturer (code in staff.yml, or free text)
+#   tentative: true shows a "Not final" tag
+#   reading, note, deadline
+#   links:     list of {text, file} (path in this repo) or {text, url}
+# Times and rooms are set per weekday and type in schedule.html.
+
+- week: 1
+  sessions:
+    - date: 2027-01-04
+      type: Lab
+    - date: 2027-01-06
+      type: Lab
+
+- week: 2
+  sessions:
+    - date: 2027-01-11
+      type: Lecture
+      topic: "Course introduction and introduction to OOP"
+      lecturer: GH
+      tentative: true
+    - date: 2027-01-11
+      type: Lab
+    - date: 2027-01-12
+      type: Lecture
+      topic: "OOP in C#"
+      lecturer: GH
+      tentative: true
+    - date: 2027-01-13
+      type: Lab
+
+- week: 3
+  sessions:
+    - date: 2027-01-18
+      type: Lecture
+      topic: "Unit testing fundamentals"
+      lecturer: GH
+      tentative: true
+    - date: 2027-01-18
+      type: Lab
+    - date: 2027-01-19
+      type: Lecture
+      topic: "OOP in C# continued"
+      lecturer: GH
+      tentative: true
+    - date: 2027-01-20
+      type: Lab
+
+- week: 4
+  sessions:
+    - date: 2027-01-25
+      type: Lecture
+      topic:
+    - date: 2027-01-25
+      type: Lab
+    - date: 2027-01-26
+      type: Lecture
+      topic:
+    - date: 2027-01-27
+      type: Lab
+      deadline: Lab 1
+
+- week: 5
+  sessions:
+    - date: 2027-02-01
+      type: Lecture
+      topic: "Cloud and containers"
+      lecturer: a guest lecturer
+      tentative: true
+    - date: 2027-02-01
+      type: Lab
+    - date: 2027-02-02
+      type: Lecture
+      topic: "Cloud and containers workshop"
+      lecturer: a guest lecturer
+      tentative: true
+    - date: 2027-02-03
+      type: Lab
+
+- week: 6
+  sessions:
+    - date: 2027-02-08
+      type: Lecture
+      topic: "Application architecture"
+      lecturer: GH
+      tentative: true
+    - date: 2027-02-08
+      type: Lab
+    - date: 2027-02-09
+      type: Lecture
+      topic: "Application architecture continued"
+      lecturer: GH
+      tentative: true
+    - date: 2027-02-10
+      type: Lab
+
+- week: 7
+  sessions:
+    - date: 2027-02-15
+      type: Lecture
+      topic: "Data access and ORMs"
+      lecturer: GH
+      tentative: true
+    - date: 2027-02-15
+      type: Lab
+    - date: 2027-02-16
+      type: Lecture
+      topic: "Integration testing"
+      lecturer: GH
+      tentative: true
+    - date: 2027-02-17
+      type: Lab
+      deadline: Lab 2
+
+- week: 8
+  sessions:
+    - date: 2027-02-22
+      type: Lecture
+      topic: "Events (synchronous)"
+      lecturer: GH
+      tentative: true
+    - date: 2027-02-22
+      type: Lab
+    - date: 2027-02-23
+      type: Lecture
+      topic:
+    - date: 2027-02-24
+      type: Lab
+
+- week: 9
+  sessions:
+    - date: 2027-03-01
+      type: Lecture
+      topic: "Events (asynchronous)"
+      lecturer: GH
+      tentative: true
+    - date: 2027-03-01
+      type: Lab
+    - date: 2027-03-02
+      type: Lecture
+      topic: "Events (asynchronous) continued"
+      lecturer: GH
+      tentative: true
+    - date: 2027-03-03
+      type: Lab
+
+- week: 10
+  sessions:
+    - date: 2027-03-08
+      type: Lecture
+      topic:
+    - date: 2027-03-08
+      type: Lab
+    - date: 2027-03-10
+      type: Lab
+      deadline: Lab 3
+
+- week: 11
+  sessions:
+    - date: 2027-03-15
+      type: Lecture
+      topic:
+    - date: 2027-03-15
+      type: Lab
+    - date: 2027-03-16
+      type: Lecture
+      topic:
+    - date: 2027-03-17
+      type: Lab
+
+- week: 12
+  sessions:
+    - date: 2027-03-22
+      type: No teaching
+      topic: Easter break
+
+- week: 13
+  sessions:
+    - date: 2027-03-30
+      type: Lecture
+      topic:
+    - date: 2027-03-31
+      type: Lab
+      deadline: Project design document
+
+- week: 14
+  sessions:
+    - date: 2027-04-05
+      type: Lecture
+      topic:
+    - date: 2027-04-05
+      type: Lab
+    - date: 2027-04-06
+      type: Lecture
+      topic:
+    - date: 2027-04-07
+      type: Lab
+
+- week: 15
+  sessions:
+    - date: 2027-04-12
+      type: Lecture
+      topic:
+    - date: 2027-04-12
+      type: Lab
+    - date: 2027-04-13
+      type: Lecture
+      topic:
+    - date: 2027-04-14
+      type: Lab
+
+- week: 16
+  sessions:
+    - date: 2027-04-19
+      type: Lecture
+      topic:
+    - date: 2027-04-19
+      type: Lab
+    - date: 2027-04-20
+      type: Lecture
+      topic:
+    - date: 2027-04-21
+      type: Lab

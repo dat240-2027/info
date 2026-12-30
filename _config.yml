@@ -1,0 +1,21 @@
+title: DAT240 Software Engineering
+description: Course page for DAT240 Software Engineering at the University of Stavanger, spring 2027.
+url: https://dat240-2027.github.io
+baseurl: /info
+
+# Course facts used on several pages. Change them here only.
+semester: Spring 2027
+org: dat240-2027
+repo_url: https://github.com/dat240-2027/info
+quickfeed_url: https://uis.itest.run/
+course_url: https://www.uis.no/en/course/DAT240_1
+timetable_url: "https://tp.educloud.no/uis/app/schedule?semester=27v&scheduleType=course&filterOpen=true&summary=true&tab=calendar&course=DAT240%C2%A41"
+# Leave empty until ready; the pages then say "to be announced".
+discord_url:
+
+markdown: kramdown
+defaults:
+  - scope: {path: ""}
+    values: {layout: default}
+# Kept in the repository, but not copied to the website.
+exclude: [README.md, vendor, Gemfile, Gemfile.lock]
