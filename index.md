@@ -11,7 +11,7 @@ wide: true
 
 <dl class="facts">
 <dt>Lectures</dt><dd>Mondays and Tuesdays 08:15–10:00 in KE E&#8209;166.</dd>
-<dt>Labs</dt><dd>Mondays 10:15–12:00 in KE D&#8209;201 and Wednesdays 14:15–16:00 in KE D&#8209;301.</dd>
+<dt>Labs</dt><dd>Mondays 10:15–12:00 in KE D&#8209;201 and Wednesdays 14:15–16:00 in KE D&#8209;301. The first lab is on Monday 11 January.</dd>
 <dt>Lab assignments</dt><dd>Three compulsory individual labs, submitted through <a href="{{ '/getting-started.html' | relative_url }}">QuickFeed</a> and approved in the lab.</dd>
 <dt>Project</dt><dd>One large <a href="{{ '/project/' | relative_url }}">group project</a> with a report and an oral exam.</dd>
 <dt>Grading</dt><dd>The final grade (A–F) is based on the group project and the oral exam. There is no written exam.</dd>

@@ -9,13 +9,6 @@
 #   links:     list of {text, file} (path in this repo) or {text, url}
 # Times and rooms are set per weekday and type in schedule.html.
 
-- week: 1
-  sessions:
-    - date: 2027-01-04
-      type: Lab
-    - date: 2027-01-06
-      type: Lab
-
 - week: 2
   sessions:
     - date: 2027-01-11
